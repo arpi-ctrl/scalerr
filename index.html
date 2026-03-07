@@ -2,98 +2,144 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Gro - AI Ad Creative Engine</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Gro — AI Creative that scales ad winners</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <div class="page-bg"></div>
-  <header class="site-header">
+  <div class="noise"></div>
+
+  <header class="header">
     <div class="container nav">
-      <div class="brand">gro<span>.</span></div>
-      <nav>
+      <a class="logo" href="#">gro<span>.</span></a>
+      <nav class="menu" aria-label="Main navigation">
         <a href="#features">Features</a>
-        <a href="#how">How it works</a>
+        <a href="#workflows">Workflows</a>
+        <a href="#results">Results</a>
         <a href="#pricing">Pricing</a>
       </nav>
-      <div class="actions">
-        <button class="btn ghost">Log in</button>
-        <button class="btn primary">Start free trial</button>
+      <div class="nav-actions">
+        <button class="btn btn-ghost">Log in</button>
+        <button class="btn btn-solid">Start free trial</button>
       </div>
     </div>
   </header>
 
   <main>
     <section class="hero container">
-      <p class="eyebrow">The AI ad creative engine for ecommerce</p>
-      <h1>Create more winning ads in minutes</h1>
-      <p class="subtext">Generate, test, and scale high-converting ad creatives with AI workflows designed for performance teams.</p>
-      <div class="cta-row">
-        <button class="btn primary large">Start creating</button>
-        <button class="btn ghost large">Watch demo</button>
+      <p class="badge">AI AD CREATIVE ENGINE</p>
+      <h1>Create more winning ads, faster.</h1>
+      <p class="lead">Gro helps performance teams generate, test, and iterate ad creatives with AI—so you can scale what works without bottlenecks.</p>
+      <div class="hero-ctas">
+        <button class="btn btn-solid btn-lg">Start free trial</button>
+        <button class="btn btn-ghost btn-lg">Book a demo</button>
       </div>
-      <div class="hero-card">
-        <img src="https://images.unsplash.com/photo-1551281044-8f4e5fbbf1f7?auto=format&fit=crop&w=1400&q=80" alt="Dashboard preview" />
+
+      <div class="hero-frame" aria-label="Dashboard preview">
+        <div class="frame-top">
+          <span></span><span></span><span></span>
+        </div>
+        <div class="dashboard">
+          <aside class="sidebar">
+            <div class="side-pill active">Overview</div>
+            <div class="side-pill">Creative Lab</div>
+            <div class="side-pill">Hooks</div>
+            <div class="side-pill">Iterations</div>
+          </aside>
+          <section class="canvas">
+            <div class="kpis">
+              <article><h3>CTR</h3><p>3.84%</p></article>
+              <article><h3>ROAS</h3><p>4.2x</p></article>
+              <article><h3>CPA</h3><p>$21.40</p></article>
+            </div>
+            <div class="cards-row">
+              <article class="mini-card"><h4>UGC Hook</h4><p>“I stopped scrolling for this...”</p></article>
+              <article class="mini-card"><h4>Offer Angle</h4><p>Limited 48h bundle + gift.</p></article>
+              <article class="mini-card"><h4>Iteration</h4><p>Variant generated from winner #14.</p></article>
+            </div>
+          </section>
+        </div>
       </div>
     </section>
 
-    <section id="features" class="container section">
-      <h2>Build ad creatives that convert</h2>
-      <div class="grid three">
-        <article class="card">
-          <h3>Instant concept generation</h3>
-          <p>Turn product pages into dozens of ad concepts, hooks, and angles instantly.</p>
+    <section id="features" class="container block">
+      <p class="section-kicker">FEATURES</p>
+      <h2>Everything else you need to launch better creatives</h2>
+      <div class="feature-grid">
+        <article class="panel">
+          <h3>Generate angles instantly</h3>
+          <p>Turn product pages into dozens of tested hooks, scripts, and concept directions in seconds.</p>
         </article>
-        <article class="card">
-          <h3>Creative production workflows</h3>
-          <p>Produce static, UGC-style, and motion creatives from one centralized workspace.</p>
+        <article class="panel">
+          <h3>Produce in one workflow</h3>
+          <p>Create static, video, and UGC-style ad variations from one shared system of prompts and assets.</p>
         </article>
-        <article class="card">
-          <h3>Performance feedback loop</h3>
-          <p>Use top-performing ads to generate next iterations and scale what works faster.</p>
+        <article class="panel">
+          <h3>Iterate from winners</h3>
+          <p>Feed top-performing ads back into Gro and spawn higher-probability variants automatically.</p>
         </article>
       </div>
     </section>
 
-    <section id="how" class="container section">
-      <h2>How Gro works</h2>
+    <section id="workflows" class="container block">
+      <p class="section-kicker">WORKFLOWS</p>
+      <h2>From brief to launch in three steps</h2>
       <div class="steps">
-        <div class="step"><span>1</span><p>Connect your store and ad account.</p></div>
-        <div class="step"><span>2</span><p>Generate ad concepts and creatives.</p></div>
-        <div class="step"><span>3</span><p>Launch, analyze, and iterate winners.</p></div>
+        <article class="step"><span>01</span><p>Import brand data and winning references.</p></article>
+        <article class="step"><span>02</span><p>Generate creative batches by format and objective.</p></article>
+        <article class="step"><span>03</span><p>Publish winners and auto-generate next iterations.</p></article>
       </div>
     </section>
 
-    <section id="pricing" class="container section">
-      <h2>Pricing</h2>
+    <section id="results" class="container block results">
+      <p class="section-kicker">RESULTS</p>
+      <h2>Built for teams scaling paid social</h2>
+      <div class="stats">
+        <article class="panel stat"><h3>2.1x</h3><p>Average creative output per week</p></article>
+        <article class="panel stat"><h3>34%</h3><p>Faster launch cycles for new concepts</p></article>
+        <article class="panel stat"><h3>27%</h3><p>Reduction in creative production costs</p></article>
+      </div>
+    </section>
+
+    <section id="pricing" class="container block pricing-wrap">
+      <p class="section-kicker">PRICING</p>
+      <h2>Simple plans for every growth stage</h2>
       <div class="pricing">
         <article class="price-card">
           <h3>Starter</h3>
-          <p class="price">$99<span>/mo</span></p>
+          <p class="price">$99<span>/month</span></p>
           <ul>
-            <li>100 ad generations</li>
-            <li>3 team members</li>
+            <li>100 generations / month</li>
+            <li>3 seats included</li>
             <li>Email support</li>
           </ul>
-          <button class="btn primary">Get started</button>
+          <button class="btn btn-solid">Get started</button>
         </article>
         <article class="price-card featured">
+          <div class="tag">Most popular</div>
           <h3>Scale</h3>
-          <p class="price">$299<span>/mo</span></p>
+          <p class="price">$299<span>/month</span></p>
           <ul>
             <li>Unlimited generations</li>
-            <li>10 team members</li>
+            <li>10 seats included</li>
             <li>Priority support</li>
           </ul>
-          <button class="btn primary">Start free trial</button>
+          <button class="btn btn-solid">Start free trial</button>
         </article>
       </div>
     </section>
   </main>
 
-  <footer class="container footer">© 2026 Gro. All rights reserved.</footer>
+  <footer class="footer container">
+    <span>© 2026 Gro</span>
+    <div>
+      <a href="#">Terms</a>
+      <a href="#">Privacy</a>
+      <a href="#">Contact</a>
+    </div>
+  </footer>
 </body>
 </html>
