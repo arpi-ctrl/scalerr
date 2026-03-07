@@ -3,67 +3,41 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Gro - AI-Powered Ads for Ecommerce Brands</title>
+  <title>Gro - Hero Section Replica (Mobile)</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <header class="header">
-    <div class="container nav">
-      <div class="logo">gro<span>.</span></div>
-      <div class="nav-right">
-        <button class="btn btn-ghost">Log in</button>
-        <button class="btn btn-solid">Get Started →</button>
+  <main class="hero-mobile">
+    <header class="topbar">
+      <div class="brand">Gro</div>
+      <div class="actions">
+        <button class="icon-btn" aria-label="Toggle theme">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20 13.5A8.5 8.5 0 1 1 10.5 4a.75.75 0 0 1 .68 1.08 7 7 0 0 0 7.74 10.19A.75.75 0 0 1 20 13.5Z"/>
+          </svg>
+        </button>
+        <button class="login-btn">Log in</button>
+        <button class="cta-btn">Get Started →</button>
       </div>
-    </div>
-  </header>
+    </header>
 
-  <main class="container">
-    <section class="hero">
+    <section class="hero-content">
       <h1>Get winning ads from your data in seconds</h1>
-      <p class="sub">Gro runs deep research on your brand and turns your data into launch-ready ads.</p>
+      <p class="subtitle">Gro runs deep research on your brand and turns your data into launch-ready ads.</p>
 
-      <div class="hero-actions">
-        <div class="chip">Analyze</div>
-        <p>Link to a specific product (like "nike.com/shoes/air-max") for 10x faster results</p>
-      </div>
-
-      <div class="meta">
-        <span>No credit card</span>
-        <span>15-90 seconds</span>
-      </div>
-    </section>
-
-    <section class="stats">
-      <p class="eyebrow">ECOM BRANDS WITH $10K+/MO AD SPEND SAW</p>
-      <div class="stats-grid">
-        <article><h2>+18%</h2><p>ROAS improvement</p></article>
-        <article><h2>+103%</h2><p>Adspend growth</p></article>
-      </div>
-      <p class="foot">Not from more ads. From smarter ads - built on the DNA of what already works.</p>
-    </section>
-
-    <section class="testimonials">
-      <article class="card">
-        <p>With Gro we save hours of repetitive work every week. But more importantly, we make smarter creative decisions. It catches things we'd normally miss, like when our audience gets tired of seeing the same ad. Gro spots it instantly.</p>
-        <strong>Outdoor hooks outperformed studio by 3.2x — we never would have known</strong>
-        <span>Chris</span>
-        <em>Founder @ Fasttrap</em>
+      <article class="analyze-card">
+        <p class="url">yourstore.com/blue-ho</p>
+        <button class="analyze-btn">Analyze <span>→</span></button>
+        <p class="helper">Link to a specific product (like "nike.com/shoes/air-max") for 10× faster results</p>
       </article>
-      <article class="card">
-        <p>Gro analyzes every detail in our videos. It shows us why a hook works. Like being filmed outdoors with motion, or how a box in the first 3 seconds creates curiosity. Those insights are pure gold for us.</p>
-        <strong>Videos with motion in the first 2s had 47% higher completion rates</strong>
-        <span>Filip</span>
-        <em>Founder @ Kattlandet</em>
-      </article>
-      <article class="card">
-        <p>We used to lose track of which angles we had tested, now Gro knows it all. Hooks, backgrounds, people, KPIs. Checking everything used to take forever. Now we don't make a move without asking Gro first.</p>
-        <strong>Our top 5 winners all shared the same background — we had no idea</strong>
-        <span>Isak</span>
-        <em>Founder @ Glimro</em>
-      </article>
+
+      <div class="pills">
+        <span><i class="dot green"></i>No credit card</span>
+        <span><i class="dot purple"></i>15–90 seconds</span>
+      </div>
     </section>
   </main>
 </body>
